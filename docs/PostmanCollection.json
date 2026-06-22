@@ -1,0 +1,121 @@
+{
+  "info": {
+    "name": "Parental Legacy API",
+    "_postman_id": "12345678-1234-1234-1234-123456789012",
+    "description": "Parental Legacy Technical Assessment APIs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Upload Excel",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": ""
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/upload",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "upload"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Analyze Data",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/analyze",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "analyze"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Generate Data",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"birthDate\": \"2003-12-02\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/generate",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "generate"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Visualize",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/visualize",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "visualize"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Download Report",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/report",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "report"
+          ]
+        }
+      }
+    }
+  ]
+}

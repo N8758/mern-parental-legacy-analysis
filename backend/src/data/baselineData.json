@@ -1,0 +1,73 @@
+[
+  {
+    "PARENTAL LEGACY": "LIFE FACTORS",
+    "__EMPTY": "MOTHER",
+    "__EMPTY_1": "FATHER",
+    "__EMPTY_2": "TOTAL",
+    "__EMPTY_3": "Minimum ",
+    "__EMPTY_4": "Maximum"
+  },
+  {
+    "PARENTAL LEGACY": "Genetic Inheritance",
+    "__EMPTY": 10.233,
+    "__EMPTY_1": 10.719,
+    "__EMPTY_2": 20.951999999999998,
+    "__EMPTY_3": 9.333,
+    "__EMPTY_4": 10.777
+  },
+  {
+    "PARENTAL LEGACY": "Constitutional Vitality",
+    "__EMPTY": 8.198,
+    "__EMPTY_1": 8.545,
+    "__EMPTY_2": 16.743000000000002,
+    "__EMPTY_3": 8.111,
+    "__EMPTY_4": 9.111
+  },
+  {
+    "PARENTAL LEGACY": "Mental Patterns",
+    "__EMPTY": 6.611,
+    "__EMPTY_1": 6.588,
+    "__EMPTY_2": 13.199,
+    "__EMPTY_3": 6.111,
+    "__EMPTY_4": 7.111
+  },
+  {
+    "PARENTAL LEGACY": "Intellectual Capacity",
+    "__EMPTY": 6.316,
+    "__EMPTY_1": 6.443,
+    "__EMPTY_2": 12.759,
+    "__EMPTY_3": 6.333,
+    "__EMPTY_4": 6.999
+  },
+  {
+    "PARENTAL LEGACY": "Emotional Foundation",
+    "__EMPTY": 7.382,
+    "__EMPTY_1": 6.606,
+    "__EMPTY_2": 13.988,
+    "__EMPTY_3": 7.111,
+    "__EMPTY_4": 7.999
+  },
+  {
+    "PARENTAL LEGACY": "Spiritual Lineage",
+    "__EMPTY": 5.109,
+    "__EMPTY_1": 5.975,
+    "__EMPTY_2": 11.084,
+    "__EMPTY_3": 5.011,
+    "__EMPTY_4": 6.011
+  },
+  {
+    "PARENTAL LEGACY": "Soul Connections",
+    "__EMPTY": 5.113,
+    "__EMPTY_1": 6.162,
+    "__EMPTY_2": 11.275,
+    "__EMPTY_3": 5.111,
+    "__EMPTY_4": 6.222
+  },
+  {
+    "PARENTAL LEGACY": "TOTAL",
+    "__EMPTY": 48.962,
+    "__EMPTY_1": 51.038000000000004,
+    "__EMPTY_2": 100,
+    "__EMPTY_3": "Values of Brown figures will always change but the total of all will come to 100"
+  }
+]

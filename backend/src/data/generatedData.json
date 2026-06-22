@@ -1,0 +1,37 @@
+[
+  {
+    "factor": "Genetic Inheritance",
+    "mother": 9.983,
+    "father": 7.271
+  },
+  {
+    "factor": "Constitutional Vitality",
+    "mother": 9.24,
+    "father": 7.161
+  },
+  {
+    "factor": "Mental Patterns",
+    "mother": 11.441,
+    "father": 6.286
+  },
+  {
+    "factor": "Intellectual Capacity",
+    "mother": 10.92,
+    "father": 9.004
+  },
+  {
+    "factor": "Emotional Foundation",
+    "mother": 8.912,
+    "father": 5.913
+  },
+  {
+    "factor": "Spiritual Lineage",
+    "mother": 9.505,
+    "father": 9.038
+  },
+  {
+    "factor": "Soul Connection",
+    "mother": 10.587,
+    "father": -15.261
+  }
+]
